@@ -1,0 +1,47 @@
+{
+  "RegAppLink": "ARM_LINK",
+  "TargetBlockName": "arm-info",
+  "AttrTagXY": "X,Y",
+  "AttrTagADIAM": "ADIAM",
+  "AttrTagSTEP": "STEP",
+  "AttrTagAQUON": "AQUON",
+  "AttrTagATYPE": "ATYPE",
+  "AttrTagAFIG": "AFIG",
+  "AttrTagNPOZ": "NPOZ",
+  "RoundStepMm": 10,
+  "MaxRebarLengthMm": 11700,
+  "OverlapFactor": 34.0,
+  "PolylineColorToDia": {
+    "1": 8,
+    "4": 12,
+    "3": 16
+  },
+  "DimColorToStep": {
+    "2": 150,
+    "1": 250,
+    "5": 300
+  },
+  "ATypeMap": {
+    "A500С": "А500С",
+    "A400": "А400",
+    "A240": "А240"
+  },
+  "AFigMap": {
+    "1": "Прямая",
+    "9": "Прочие"
+  },
+  "StandardMap": {
+    "A240": "ГОСТ Р 52544-2006",
+    "A300": "ГОСТ Р 52544-2006",
+    "A400": "ГОСТ Р 52544-2006",
+    "A500": "ГОСТ Р 52544-2006",
+    "A500С": "ГОСТ Р 52544-2006",
+    "B500": "ГОСТ 10884-94"
+  },
+  "LinearWeightMap": {
+    "8": 0.395,
+    "12": 0.888,
+    "16": 1.578,
+    "20": 2.467
+  }
+}
